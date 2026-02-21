@@ -1,1 +1,10 @@
-
+Package: mythicos-core-verrou
+Version: 1.0.0
+Architecture: all
+Maintainer: Studio Hastag <dev@hastag.fr>
+Provides: mint-meta-cinnamon, mint-meta-core
+Replaces: mint-meta-cinnamon, mint-meta-core
+Conflicts: mint-meta-cinnamon
+Description: Verrou de compatibilité pour MythicOS. 
+ Ce paquet permet de supprimer les dépendances forcées de Mint pour installer les apps Studio Hastag.
+ 
